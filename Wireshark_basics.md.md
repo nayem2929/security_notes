@@ -1,0 +1,2 @@
+Packet search:
+- Packets can be searched using their sequence number, or packet content. For packet content, strings, regex, display filter and hex can be used, although strings and regex are used the most. 
