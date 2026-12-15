@@ -5,4 +5,8 @@ Filters:
 - Conversation filter: Shows all related packets
 - Prepare as filter: allows combining with other filters
 - Apply as column: Adds new column to the packet list pane
-- Follow stream: Shows the entire stream of information on the application level, blue for ser
+- Follow stream: Shows the entire stream of information on the application level, blue for server-side and red for client-side.
+- Display filters:
+	- Filter by protocol: just enter the name in the bar
+	- port: `protocolName.port==<portNumber>`
+	- IP Address: `ip.addr == <IP address>`
